@@ -6,6 +6,8 @@
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
 [![Skills](https://img.shields.io/badge/skills.sh-Compatible-green)](https://skills.sh)
 
+![Github-Bookmark Banner](banner.jpg)
+
 我的 GitHub Stars 列表里有 300 多个项目。每次看到好项目就点 Star，觉得"以后用得上"。
 
 直到有一天想找一个上周看到的开源工具。翻遍 Stars —— 找不到。不记得名字，不记得作者，只记得"大概是个 CLI 工具"。300 多条记录，按时间排序，一条条翻？算了。
@@ -183,6 +185,7 @@ echo "/Users/YOUR_USERNAME/Documents/GitHub项目收藏夹.md" > ~/.claude/skill
 ```
 Github-Bookmark/
 ├── SKILL.md              # 技能定义（Claude Code 读取这个文件）
+├── banner.jpg            # 项目 Banner 图
 ├── LICENSE               # Apache 2.0
 └── README.md             # 你正在读的这个文件
 ```
