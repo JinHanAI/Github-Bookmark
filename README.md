@@ -71,6 +71,19 @@ AI        ❯ 🔍 获取项目信息...
 
 **收藏完就是能查的。** 什么分类、多少 Stars、装没装、为什么收藏，全在眼前。
 
+### 使用效果
+
+<table>
+<tr>
+<td align="center"><b>使用过程</b></td>
+<td align="center"><b>收藏结果</b></td>
+</tr>
+<tr>
+<td><img src="screenshot-usage.png" alt="Usage" width="400"/></td>
+<td><img src="screenshot-result.png" alt="Result" width="400"/></td>
+</tr>
+</table>
+
 ---
 
 ## 安装
@@ -186,6 +199,8 @@ echo "/Users/YOUR_USERNAME/Documents/GitHub项目收藏夹.md" > ~/.claude/skill
 Github-Bookmark/
 ├── SKILL.md              # 技能定义（Claude Code 读取这个文件）
 ├── architecture.png            # 项目架构图
+├── screenshot-usage.png       # 使用过程截图
+├── screenshot-result.png      # 收藏结果截图
 ├── LICENSE               # Apache 2.0
 └── README.md             # 你正在读的这个文件
 ```
