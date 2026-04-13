@@ -6,7 +6,7 @@
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
 [![Skills](https://img.shields.io/badge/skills.sh-Compatible-green)](https://skills.sh)
 
-![Github-Bookmark Banner](banner.jpg)
+![Github-Bookmark Architecture](architecture.png)
 
 我的 GitHub Stars 列表里有 300 多个项目。每次看到好项目就点 Star，觉得"以后用得上"。
 
@@ -185,7 +185,7 @@ echo "/Users/YOUR_USERNAME/Documents/GitHub项目收藏夹.md" > ~/.claude/skill
 ```
 Github-Bookmark/
 ├── SKILL.md              # 技能定义（Claude Code 读取这个文件）
-├── banner.jpg            # 项目 Banner 图
+├── architecture.png            # 项目架构图
 ├── LICENSE               # Apache 2.0
 └── README.md             # 你正在读的这个文件
 ```
